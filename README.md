@@ -1,8 +1,23 @@
-# PixelTree Node v1.0 — Enclosure Chassis & Drill Templates
+<div align="center">
+
+# 🎄 PixelTree Node v1.0 — Enclosure Chassis & Drill Templates
+
+
+[![Watch the Tutorial](https://img.shields.io/badge/Watch-YouTube_Tutorial-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=Se9Jh61SyGI) [![Read the Article](https://img.shields.io/badge/Read-Website_Article-blue?style=for-the-badge&logo=firefox)](https://bj-dehaan-solutions.com.au/articles/arduino-esp32-iot/800-leds-through-one-waterproof-box)
+
+[![Project Available on PCBWay](pcb-project-image.png)](https://www.pcbway.com/project/shareproject/High_Current_ESP32_WLED_Controller_7ebfa690.html)
+
+---
+
+
+<img src="enclosure.jpg" alt="Assembled Enclosure" width="800"/> 
+
+</div>
+
 
 Mechanical CAD files, 3D-printable sled STLs, PCB STEP reference, and 1:1 printable drill stencils for armoring the **[PixelTree Node v1.0](https://github.com/Ben-BJD/Pixel-Tree-Controller)** (an 800-LED, 8-channel ESP32-S3 WLED controller) inside a waterproof **BUD Industries `PTR-28483`** NEMA enclosure.
 
-[![Project Available on PCBWay](pcb-project-image.png)](https://www.pcbway.com/project/shareproject/High_Current_ESP32_WLED_Controller_7ebfa690.html)
+
 
 ---
 
